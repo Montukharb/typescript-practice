@@ -1,0 +1,7 @@
+# nodemodule are note uploded
+node_modules/
+.env
+dist/
+build/
+*.log
+.DS_Store
